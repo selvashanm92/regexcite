@@ -25,6 +25,8 @@ for matching human text, you'll want \code{\link[stringr:coll]{coll()}} which
 respects character matching rules for the specified locale.
 
 You can not match boundaries, including \code{""}, with this function.}
+
+\item{n}{number of element to split}
 }
 \value{
 A charatcer vector
