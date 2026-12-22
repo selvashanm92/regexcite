@@ -2,6 +2,7 @@
 #'
 #' @param string A character vector with one element
 #' @inheritParams stringr::str_replace
+#' @param n number of element to split
 #'
 #' @returns A charatcer vector
 #' @export
